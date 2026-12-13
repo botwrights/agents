@@ -14,8 +14,10 @@ rightsized-agents/
 wrightd/
   AGENTS.md                department rules and resource map
   rowan.md                 department lead and planner (Opus 5.5)
+web/
+  AGENTS.md                department rules and resource map
+  willow.md                department lead and planner (Opus 5.5)
 ```
-The `web/` department follows the same shape, with its own `AGENTS.md` and lead prompt.
 
 ## Restore a bot from its file
 1. Open the bot's settings and replace its standing instructions (SOUL.md) with the file's text, unchanged.
