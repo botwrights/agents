@@ -11,8 +11,11 @@ rightsized-agents/
   briar.md                 executor (Sonnet 5.5)
   sorrel.md                reviewer (Sonnet 5.5)
   alder.md                 department lead and planner (Opus 5.5)
+wrightd/
+  AGENTS.md                department rules and resource map
+  rowan.md                 department lead and planner (Opus 5.5)
 ```
-Later departments (`wrightd/`, `web/`) follow the same shape, each with its own `AGENTS.md` and lead prompt.
+The `web/` department follows the same shape, with its own `AGENTS.md` and lead prompt.
 
 ## Restore a bot from its file
 1. Open the bot's settings and replace its standing instructions (SOUL.md) with the file's text, unchanged.
