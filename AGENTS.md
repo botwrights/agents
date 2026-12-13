@@ -17,7 +17,7 @@ These rules apply to every botwrights repo and every bot. A department's own `AG
 | Project repos (local) | C:\Users\manza\Documents\botwrights\<project> | all | the project's executor |
 | This file | AGENTS.md | all | changed only by issue → PR with a human yes |
 
-Roles per department: lead (plans, designs the team), executor, reviewer. Interim for rightsized-agents: Bramble plans, Briar executes, Sorrel reviews, until its lead's prompt is added.
+Roles per department: lead (plans, designs the team), executor, reviewer. rightsized-agents: Alder plans, Briar executes, Sorrel reviews.
 
 Project repos carry no `.agents/` folder; their bot instructions live in this repo under `<project>/`.
 
@@ -40,12 +40,12 @@ Project repos carry no `.agents/` folder; their bot instructions live in this re
 | Human | Bramble | New request or bug | chat message |
 | Bramble | Department lead | Cross-project request or contract change | issue link + 4-line handoff |
 | Bramble or lead | Human | Questions, then plan for approval | issue link + plan |
-| Bramble or lead | Executor | Plan approved (rightsized-agents interim: Bramble → Briar) | 4-line handoff |
+| Bramble or lead | Executor | Plan approved | 4-line handoff |
 | Executor | Reviewer | PR open, Medium/High | 4-line handoff |
 | Reviewer | Executor | Changes requested, or approved (Medium) | 4-line handoff |
 | Reviewer | Human | Approved, High | 4-line handoff |
-| Executor | Lead (interim Bramble) | Merged, released, issue closed (Low) | 4-line handoff |
-| Any | Lead (interim Bramble) | 2nd failure needs diagnosis | 4-line handoff |
+| Executor | Lead | Merged, released, issue closed (Low) | 4-line handoff |
+| Any | Lead | 2nd failure needs diagnosis | 4-line handoff |
 
 ## Complexity Rating
 - **Low:** single file, reversible, patch bump → the executor self-checks.
