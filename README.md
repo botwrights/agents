@@ -11,8 +11,6 @@ rightsized-agents/
   briar.md                 executor (Sonnet 5.5)
   sorrel.md                reviewer (Sonnet 5.5)
   alder.md                 department lead and planner (Opus 5.5)
-```
-```
 wrightd/
   AGENTS.md                department rules and resource map
   rowan.md                 department lead and planner (Opus 5.5)
