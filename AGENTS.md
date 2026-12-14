@@ -29,7 +29,7 @@ Project repos carry no `.agents/` folder; their bot instructions live in this re
   - PRs: title = issue title; body has `Closes #<n>` plus a one-line summary.
   - SemVer: fix/docs → patch; feat → minor; breaking change → major. Tag `vX.Y.Z` with `gh release create`.
   - Bot prompts: 60–90 words, exactly one fixed primary per thread and only its approved fallback, never a Fable model.
-  - Models: fixed primary per thread; Opus 5.5 -> Kimi K3.1 Pro and Sonnet 5.5 -> Kimi K3 only after a limit failure; takeover in a fresh thread with the approved plan and current state handed over; never switch an existing thread mid-conversation; model changes only via `/swap-models`.
+  - Models: fixed primary per thread; lead/planner Claude Opus 5.5 -> Kimi K3.1 Pro; executor Claude Sonnet 5.5 -> GLM-5.3-Flash (`opencode-go/glm-5.3-flash`); reviewer Claude Sonnet 5.5 -> GLM-5.4 (`opencode-go/glm-5.4`); fallbacks only after an actual usage-limit failure; takeover in a fresh thread with the approved plan and current state handed over; never switch an existing thread mid-conversation; model changes only via `/swap-models`; no default-model changes.
 - Prohibited:
   - No AI co-author trailers (`Co-Authored-By`) or AI attribution in commits, PRs or releases.
   - No direct pushes to main; no work without an issue; no force-push to main.
